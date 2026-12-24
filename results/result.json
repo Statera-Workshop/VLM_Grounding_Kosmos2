@@ -1,0 +1,17 @@
+{
+ "name": "vlm_kosmos2",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "accuracy not above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.305,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.056,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-24 15:32",
+ "notes": "Kosmos-2 (Peng et al. 2023); weights microsoft/kosmos-2-patch14-224; shape 0.540, relation 0.070; parsable replies 135/200; seed 777"
+}
